@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSc 8830 Computer Vision — Assignment Portal</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f8f9fa;
+      color: #212529;
+    }
+    header {
+      border-bottom: 2px solid #dee2e6;
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 26px;
+    }
+    .subtitle {
+      margin: 0;
+      color: #555;
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .card h2 {
+      margin: 0 0 6px 0;
+      font-size: 18px;
+      color: #0d6efd;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #495057;
+    }
+    .btn {
+      white-space: nowrap;
+      padding: 10px 16px;
+      background: #0d6efd;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background: #0b5ed7;
+    }
+    .btn-disabled {
+      white-space: nowrap;
+      padding: 10px 16px;
+      background: #e9ecef;
+      color: #6c757d;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: default;
+    }
+    .note {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CSc 8830: Computer Vision — Assignment Submissions</h1>
+    <p class="subtitle">Tejaswini Kolliboni · Interactive Web Applications &amp; Pre-Computed Outputs</p>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <h2>Module 2 — Real-World 2D Object Dimension Measurement</h2>
+        <p>Camera calibration, perspective projection, and interactive 2-point millimeter measurement.</p>
+      </div>
+      <a class="btn" href="https://cv-module-2-assignment.onrender.com/" target="_blank" rel="noopener">Open App &rarr;</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Module 3 — Spatial vs. Fourier Domain Blurring</h2>
+        <p>From-scratch 2D spatial convolution vs. frequency-domain filtering with PSNR equivalence verification.</p>
+      </div>
+      <a class="btn" href="https://cv-module3.onrender.com/" target="_blank" rel="noopener">Open App &rarr;</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Module 4 — Human Boundary Segmentation (RGB &amp; Thermal)</h2>
+        <p>Classical saliency + GrabCut and Otsu polarity segmentation benchmarked against SAM2.</p>
+      </div>
+      <a class="btn" href="https://cv-module4.onrender.com/" target="_blank" rel="noopener">Open App &rarr;</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Module 6 — Optical Flow Tracking &amp; Planar Structure from Motion</h2>
+        <p>Lucas-Kanade optical flow validation and 4-view planar 3D camera/object reconstruction.</p>
+      </div>
+      <a class="btn" href="https://cv-module-6.onrender.com/" target="_blank" rel="noopener">Open App &rarr;</a>
+    </div>
+
+    <!-- Assignment 7: Replace the <span class="btn-disabled"> line with an <a class="btn" href="..."> link once deployed -->
+    <div class="card">
+      <div>
+        <h2>Module 7 — Computer Vision Assignment 7</h2>
+        <p>Interactive web application &amp; pre-computed output preview.</p>
+      </div>
+      <span class="btn-disabled">Coming Soon</span>
+    </div>
+  </div>
+
+  <p class="note">
+    Note: Each linked page includes pre-computed sample output previews at the top for immediate inspection, followed by the live interactive tool. (Render free-tier instances may take ~30–50 seconds to wake if idle.)
+  </p>
+</body>
+</html>
